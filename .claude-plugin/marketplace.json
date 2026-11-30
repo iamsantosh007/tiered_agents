@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "tiered-agents",
+  "description": "Tiered parallel subagents for Claude Code.",
+  "owner": {
+    "name": "tiered-agents contributors"
+  },
+  "plugins": [
+    {
+      "name": "tiered-agents",
+      "source": "./",
+      "description": "Split a big task into parallel subagents, each on the cheapest model that can finish it.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
