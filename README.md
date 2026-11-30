@@ -29,13 +29,13 @@ See [skills/tiered-agents/SKILL.md](skills/tiered-agents/SKILL.md) for the full 
 In Claude Code, run:
 
 ```
-/plugin install tiered-agents --marketplace iamsantosh007/tiered-agents
+/plugin install tiered-agents --marketplace iamsantosh007/tiered_agents
 ```
 
 On older Claude Code versions, add the marketplace first:
 
 ```
-/plugin marketplace add iamsantosh007/tiered-agents
+/plugin marketplace add iamsantosh007/tiered_agents
 /plugin install tiered-agents@tiered-agents
 ```
 
@@ -46,16 +46,16 @@ As a plugin, the command is `/tiered-agents:tiered-agents`.
 Copy the skill into your personal skills folder:
 
 ```bash
-git clone https://github.com/iamsantosh007/tiered-agents.git
+git clone https://github.com/iamsantosh007/tiered_agents.git
 mkdir -p ~/.claude/skills
-cp -r tiered-agents/skills/tiered-agents ~/.claude/skills/
+cp -r tiered_agents/skills/tiered-agents ~/.claude/skills/
 ```
 
 Or install it for one project only:
 
 ```bash
 mkdir -p .claude/skills
-cp -r tiered-agents/skills/tiered-agents .claude/skills/
+cp -r tiered_agents/skills/tiered-agents .claude/skills/
 ```
 
 Restart Claude Code. The skill loads automatically when a task is big enough to split,
