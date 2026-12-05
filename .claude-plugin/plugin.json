@@ -1,6 +1,6 @@
 {
   "name": "tiered-agents",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Split a big task into parallel subagents, each on the cheapest model that can finish it: Opus plans and reviews, Sonnet executes, Haiku runs chores.",
   "author": {
     "name": "tiered-agents contributors"
