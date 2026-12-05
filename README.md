@@ -24,6 +24,8 @@ parallel agents and it loads by itself.
 ## How it works
 
 1. **Plan:** Opus splits the task into subtasks that do not touch the same files.
+   For each subtask with real behaviour (an API, auth, payments), it lists every scenario:
+   bad input, success, each failure, partial failure, retries, abuse. Each one becomes a test.
 2. **Ask:** if the work touches money, auth, deletes or prod data, or needs more than 5 agents, it waits for your OK.
 3. **Run:** subtasks run in parallel (max 8), each in its own git worktree.
 4. **Review:** Opus reads every diff, sends bad ones back, then merges.
